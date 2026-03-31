@@ -1,4 +1,5 @@
 {
+  "$schema": "https://json.schemastore.org/package.json",
   "name": "ginkgoch-osmdl",
   "version": "1.0.0",
   "description": "CLI tool to query and download OpenStreetMap shapefiles from Geofabrik",
