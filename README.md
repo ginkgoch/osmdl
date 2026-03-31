@@ -24,15 +24,15 @@ npm install -g
 Or run directly:
 
 ```bash
-npx osm-downloader list
+npx ginkgoch-osmdl list
 ```
 
 ## Quick Start
 
 ```bash
-osm list                           # List all regions
-osm list berlin                    # Search for regions
-osm download berlin -o ./data      # Download a shapefile
+osmdl list                           # List all regions
+osmdl list berlin                    # Search for regions
+osmdl download berlin -o ./data      # Download a shapefile
 ```
 
 ## Commands
@@ -42,13 +42,13 @@ osm download berlin -o ./data      # Download a shapefile
 List and search available regions with shapefiles.
 
 ```bash
-osm list                           # List all regions
-osm list berlin                    # Search by name, ID, parent, or country code
-osm list germany                   # Find all German states
-osm list DE                        # Search by country code
-osm list norcal --fuzzy           # Fuzzy search for typo tolerance
-osm list --format json            # Output as JSON
-osm list --no-cache               # Force fetch latest data
+osmdl list                           # List all regions
+osmdl list berlin                    # Search by name, ID, parent, or country code
+osmdl list germany                   # Find all German states
+osmdl list DE                        # Search by country code
+osmdl list norcal --fuzzy           # Fuzzy search for typo tolerance
+osmdl list --format json            # Output as JSON
+osmdl list --no-cache               # Force fetch latest data
 ```
 
 **Search:** Case-insensitive substring match across region name, ID, parent, and country code.
@@ -65,9 +65,9 @@ osm list --no-cache               # Force fetch latest data
 Show detailed JSON information for a specific region.
 
 ```bash
-osm detail berlin
-osm detail bayern
-osm detail us/california
+osmdl detail berlin
+osmdl detail bayern
+osmdl detail us/california
 ```
 
 | Option       | Description                              |
@@ -79,8 +79,8 @@ osm detail us/california
 Download shapefiles for one or more regions.
 
 ```bash
-osm download berlin -o ./data
-osm download bayern hamburg -o ./data
+osmdl download berlin -o ./data
+osmdl download bayern hamburg -o ./data
 ```
 
 | Option        | Description                              |
